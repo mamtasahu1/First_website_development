@@ -1,0 +1,384 @@
+header .head{
+    background-color: #D9D9D9;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding:5px 0px 5px 30px;
+    margin:auto;
+  
+}
+
+nav{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  margin:auto;
+}
+
+nav .social-icons{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 0px 0px 0px 70px;
+    padding: auto;
+}
+
+nav .location{
+    padding: 0px 40px 0px 1060px;
+    margin: auto;
+}
+
+
+.logo{
+    padding: 10px 0px 10px 70px;
+    width: 175px;
+    height: 69px;
+}
+
+.logo img{
+    width: 100%;
+    height: 100%;
+}
+
+header .content{ 
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 100px 0px 0px;
+}
+
+.content .menu{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 80px;
+}
+
+.content .menu{
+    padding: 0px 0px 0px 200px;
+    font-size: 20px;
+}
+
+.content .contact{
+    background-color: #305E76;
+    width: 160px;
+    height: 30px;
+    border-radius: 5px;
+    padding: 5px 29px;
+    color: #FFFFFF;
+    font-size: 15px;
+}
+
+.content .content-contact{
+    color: white;
+}
+
+.content .fa-regular{
+    color: white;
+}
+
+.hero-title{
+    color: #F8761F;
+    text-transform: capitalize;
+    font-size: 16px;
+}
+
+
+.hero-heading{
+    color: white;
+    text-transform: capitalize;
+    font-size: 37px;
+} 
+
+.hero-foot{
+    color: white;
+    padding: 20px 0px 0px 0px;
+    width: 630px;
+}
+
+.hero{
+    background-color: #105A74;
+    height: 400px;
+}
+
+.title{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 80px 0px 0px 0px;
+}
+
+.hero .container{
+    display: flex;
+    flex-direction: row;
+    gap: 7px;
+}
+
+.communication{
+    width: 610px;
+    height: 380px;
+    padding: 30px 0px 0px 20px;
+    display: flex;
+}
+
+.communication img{
+    width: 100%;
+    height: 100%;
+}
+
+.shadow{
+    height: 480px;
+}
+
+.entrust{
+    width: 970px;
+    text-align: center;
+    padding: 65px 0px 0px 320px;
+}
+
+.application{
+    background-color: white;
+    width: 245px;
+    height: 274px;
+    box-shadow: 0px 2px 2px 3px #D9D9D9;
+}
+
+.application h2{
+    padding: 20px 0px 0px 30px;
+    font-size: 21px;
+}
+
+.application p{
+     padding: 0px 0px 0px 50px;
+     color: #3E3C3C;
+}
+
+.for-gap{
+    display: flex;
+    flex-direction: column;
+    gap: 45px;
+}
+
+.for-row{
+    display: flex;
+    flex-direction: row;
+    gap: 95px;
+}
+
+
+.mobile{
+    background-color: white;
+    width: 245px;
+    height: 274px;
+    box-shadow: 0px 2px 2px 3px #D9D9D9;
+}
+
+.mobile h2{
+    padding: 35px 0px 0px 22px;
+    font-size: 21px;
+}
+
+.mobile p{
+     padding: 5px 0px 0px 50px;
+     color: #3E3C3C;
+}
+
+.static{
+    background-color: white;
+    width: 245px;
+    height: 274px;
+    box-shadow: 0px 2px 2px 3px #D9D9D9;
+}
+
+.static h2{
+    padding: 37px 0px 0px 41px;
+    font-size: 21px;
+}
+
+.static p{
+     padding: 0px 0px 0px 50px;
+     color: #3E3C3C;
+}
+
+.static span{
+    padding: 0px 0px 0px 10px;
+}
+
+.search{
+    background-color: white;
+    width: 245px;
+    height: 274px;
+    box-shadow: 0px 2px 2px 3px #D9D9D9;
+}
+
+.search h2{
+    padding: 34px 0px 0px 26px;
+    font-size: 21px; 
+}
+
+@media (min-width: 0px) and (max-width: 440px){
+    header .head{
+        display: none;
+    }
+
+   .upper .social-icons{
+    display: none;
+   }
+    .upper .location{
+     display: none;
+    }
+
+    .contact{
+        display: none;
+    }
+
+    header .content{
+        display: flex;
+        flex-direction: row;
+        gap: 5px;
+        padding: 8px 0px 0px 0px;
+        align-items: normal;
+        justify-content: normal;
+    }
+
+    .menu i{
+        display: none;
+    }
+
+    .logo{
+        padding: 10px 0px 10px 20px;
+        width: 90px;
+        height: 55px;
+    }
+
+    .logo img{
+        width: 100%;
+        height: 100%;
+    }
+
+    .content .menu{
+        display: flex;
+        flex-direction: row;
+        gap: 20px;
+        padding: 0px 0px 0px 5px;
+        font-size: 12.6px;
+    }
+
+    .hero .container{
+        display: flex;
+        flex-direction: column;
+        gap: 7px;
+    }
+
+    .hero-title{
+        font-size: 13px;
+        padding: 0px 0px 0px 170px;
+    }
+
+    .hero{
+        height: 250px;
+    }
+
+    .title{
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        padding: 40px 0px 0px 20px;
+    }
+
+    .hero-heading{
+        font-size: 25px;
+        padding: 0px 0px 0px 120px;
+    }
+
+    .hero-foot{
+        width: 380px;
+        font-size: 15px;
+        padding: 20px 0px 0px 20px;
+        text-align: center;
+    }
+
+     .tech-img{
+        display: none;
+    }
+
+    .shadow{
+        height: 1080px;
+    }
+    
+    .entrust{
+        font-size: 15px;
+        padding: 30px 0px 0px 36px;
+        width: 395px;
+    }
+
+    .for-row{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        padding: 0px 0px 0px 20px;
+    }
+
+     .application{
+        width: 400px;
+        height: 220px;
+    }
+
+    .application h2{
+        padding: 20px 0px 0px 20px;
+        font-size: 19px;
+    }
+
+    .application p{
+        padding: 0px 0px 0px 30px;
+        font-size: 14px;
+    }
+
+     .mobile{
+        width: 400px;
+        height: 220px;
+    }
+
+    .mobile h2{
+        padding: 20px 0px 0px 20px;
+        font-size: 19px;
+    }
+
+    .mobile p{
+        padding: 0px 0px 0px 30px;
+        font-size: 14px;
+    }
+
+     .static{
+        width: 400px;
+        height: 250px;
+    }
+
+    .static h2{
+        padding: 20px 0px 0px 20px;
+        font-size: 19px;
+    }   
+
+    .static p{
+        padding: 0px 0px 0px 30px;
+        font-size: 14px;
+    }
+
+     .search{
+        width: 400px;
+        height: 50px;
+    }
+
+    .search h2{
+        padding: 15px 0px 0px 20px;
+        font-size: 19px;
+    }
+
+}
